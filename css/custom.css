@@ -1,0 +1,85 @@
+/* ======================================================= */
+/* 1. CUSTOM STYLE UNTUK SIDEBAR (NAVIGASI KIRI)           */
+/* ======================================================= */
+.main-sidebar {
+    background-color: #2c3e50 !important; /* Warna abu-abu gelap/hitam (Ganti sesuai warna PLN) */
+    color: #ecf0f1;
+    border-right: 1px solid #3c4a5c;
+}
+
+.brand-link {
+    /* Style untuk logo PLN */
+    border-bottom: 1px solid #3c4a5c;
+    padding: 15px 10px;
+}
+
+.nav-sidebar .nav-item .nav-link {
+    color: #bdc3c7; /* Warna teks menu default */
+    border-radius: 0;
+    margin-bottom: 5px;
+    padding: 10px 15px;
+}
+
+/* Style untuk menu yang sedang aktif (Beranda) */
+.nav-sidebar .nav-item .nav-link.active {
+    background-color: #ff9933; /* Warna PLN: Oranye/Kuning */
+    color: #2c3e50;
+    font-weight: bold;
+    box-shadow: 2px 0 0 0 #ff9933 inset; /* Garis vertikal di kiri */
+}
+
+/* ======================================================= */
+/* 2. CUSTOM STYLE UNTUK KARTU METRIK (INFO BOX)           */
+/* ======================================================= */
+.info-box {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sedikit bayangan */
+    padding: 15px;
+}
+
+/* Mengubah posisi Ikon agar di kanan atas */
+.info-box .info-box-icon {
+    float: right;
+    width: auto;
+    height: auto;
+    background: none !important;
+    font-size: 1.5rem;
+}
+
+.info-box-content {
+    display: block;
+    margin-left: 0;
+}
+
+.info-box-text {
+    font-size: 0.9rem;
+    color: #95a5a6 !important; /* Abu-abu muda */
+    margin-bottom: 5px;
+}
+
+.info-box-number {
+    font-size: 1.8rem;
+    font-weight: 700 !important;
+    color: #34495e; /* Hitam gelap */
+    margin-bottom: 5px;
+}
+
+/* Style untuk teks perubahan trend (18.1% dari bulan lalu) */
+.text-sm i {
+    font-size: 0.8rem;
+}
+
+/* ======================================================= */
+/* 3. STYLE LAINNYA (Kartu Konten)                          */
+/* ======================================================= */
+.card {
+    border-radius: 8px;
+    border: 1px solid #ebebeb;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+.content-header .row {
+    padding-left: 10px;
+    padding-right: 10px;
+}
